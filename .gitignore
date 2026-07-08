@@ -1,0 +1,11 @@
+*.zip
+*.doc
+*.docx
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+node_modules/
+dist/
+.vite/
+__pycache__/
